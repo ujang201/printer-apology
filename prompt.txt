@@ -1,0 +1,5 @@
+The Printer Apology — one apology note as if an office printer wrote it to the people who use it, at most 120 characters, written by a deterministic TypeScript program (main.ts) that writes the apology to entry.txt.
+
+The apology: "Sorry I ate your report and jammed on page 39. The cheap paper tasted like regret, and honestly, so did the staples." (116 characters)
+
+Why it works: it is the printer speaking, not the office writing about the printer — eating a report and jamming mid-print, fed cheap paper, swallowing staples — in a first-person apology, with the punch at the end: the staples, the smallest indignity, are what finally got to it.
